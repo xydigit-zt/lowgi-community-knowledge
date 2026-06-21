@@ -1,11 +1,15 @@
-# 知识库更新日志
+# Knowledge Base Changelog / 知识库更新日志
 
 ## 2026-06-21
 
-- **初始化**：建立知识库基础框架，完成项目README和贡献指南。
-- **核心概念**：添加 GI 和 GL 概念说明。
-- **食材库**：首批收录燕麦片、糙米、西兰花、苹果、鸡胸肉、藜麦、菠菜、蓝莓、鸡蛋、豆腐。
-- **食谱库**：添加燕麦蓝莓碗、鸡蛋菠菜炒、烤鸡沙拉、希腊酸奶莓果芭菲。
-- **实用指南**：添加食品标签阅读指南、外出就餐小贴士。
-- **社区**：添加 FAQ。
-- **自动化**：实现 PR 验证工作流。
+- **Multi-language** ([en](/en/), [zh](/zh/)): Restructured the entire knowledge base to support multiple languages. All content now lives under language subdirectories (`en/`, `zh/`).
+- **English content** (`en/`): Added full English translations — 2 concepts, 10 foods, 4 recipes, 2 guides, FAQ.
+- **Chinese content** (`zh/`): Moved existing Chinese content to `zh/` directory.
+- **Root**: Added language selection page (`index.md`), language support doc (`LANGUAGES.md`), updated README and CONTRIBUTING for multi-language workflows.
+- **Initial release** (pre-restructure):
+  - Core framework with OKF directory structure
+  - GI/GL concept docs
+  - 10 initial food entries
+  - 4 low-GI recipes
+  - 2 guides + FAQ
+  - PR validation workflow

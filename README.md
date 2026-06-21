@@ -1,27 +1,30 @@
-# 🌿 低GI食谱知识库
+# 🌿 Low-GI Community Knowledge Base
 
-为糖尿病人提供可靠、开放的开源食谱指南。
+An open-source, community-driven knowledge base for low glycemic index (GI) foods and recipes, designed to help people with diabetes access reliable, practical dietary guidance.
 
-## 项目目标
+**[🌐 Browse the Knowledge Base →](/en/index.md)**
 
-构建一个由社区驱动的低GI（血糖生成指数）食品与食谱知识库，帮助糖友及其家人获取科学、实用的饮食参考，通过开源协作让知识惠及更多人。
+## Features
 
-## 如何使用
+- **Core Concepts** — Understand GI and GL and their role in diabetes management
+- **Food Database** — Look up GI values and nutritional profiles for common foods
+- **Recipe Collection** — Community-verified low-GI recipes with full nutritional analysis
+- **Practical Guides** — Tips on shopping, cooking, and dining out
+- **Built for Contribution** — Open Knowledge Foundation (OKF) standards, easy to contribute
 
-从 [index.md](index.md) 开始浏览知识库，或按分类直达：
+## Languages
 
-- **核心概念** ([concepts/](concepts/))
-- **食材库** ([foods/](foods/))
-- **食谱库** ([recipes/](recipes/))
-- **实用指南** ([guides/](guides/))
-- **社区共建** ([community/](community/))
+| Language | Status |
+|----------|--------|
+| [English](/en/) | ✅ Active |
+| [中文](/zh/) | ✅ Active |
 
-## 如何贡献
+## How to Contribute
 
-我们欢迎所有形式的贡献！请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 了解参与方式。
+We welcome all forms of contribution! See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
 
-所有内容遵循 OKF（Open Knowledge Foundation）规范。
+All content follows OKF (Open Knowledge Foundation) standards.
 
-## 许可证
+## License
 
-本项目采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 许可证。
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
